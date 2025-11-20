@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    color:#fff;
+    text-align:center;
+    overflow-x:hidden;
+        background: linear-gradient(to right, #5e0447, #6f0941);
+
+}
+
+/* CONTAINER */
+.container{
+    padding:40px 20px;
+    max-width:850px;
+    margin:auto;
+}
+
+/* 3D TEXT */
+.title{
+    font-size:2.4rem;
+    font-weight:800;
+    color:#e2dcdf;
+  
+    margin-bottom:25px;
+}
+
+/* Paragraph Colors */
+.p1{
+    font-size:1.3rem;
+    color:#afa8aa;
+    font-weight:600;
+}
+
+.p2{
+    color:#060305;
+    font-size:1.2rem;
+    margin-top:15px;
+    line-height:1.7;
+    font-weight:600;
+}
+
+/* Balloons Animation */
+.balloons{
+    font-size:40px;
+    animation: float 3s infinite ease-in-out;
+    margin-bottom:15px;
+}
+
+@keyframes float{
+    0%{ transform:translateY(0); }
+    50%{ transform:translateY(-15px); }
+    100%{ transform:translateY(0); }
+}
+
+/* Cake animation */
+.cake{
+    font-size:60px;
+    margin-top:25px;
+    animation: bounce 1.6s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-15px); }
+}
+
+/* Hover Effects */
+h1:hover, p:hover, .cake:hover{
+    transform:scale(1.07);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+/* Flower Falling */
+.flower{
+    position:fixed;
+    top:-10%;
+    font-size:28px;
+    animation: fall linear infinite;
+    opacity:0.9;
+    z-index:9999;
+}
+
+@keyframes fall {
+    0%{ transform:translateY(-10vh) rotate(0deg); }
+    100%{ transform:translateY(120vh) rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width:600px){
+    .title{ font-size:1.8rem; }
+    .p1, .p2{ font-size:1rem; }
+    .cake{ font-size:45px; }
+}
